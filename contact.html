@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Us | Source Nest</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar">
+    <div class="logo">
+      <a href="index.html"><img src="images/logo.jpeg" alt="Source Nest Logo"></a>
+    </div>
+    <button class="menu-toggle" id="menu-toggle">☰</button>
+    <nav class="nav-menu" id="nav-menu">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="buyers.html">For Buyers</a></li>
+        <li><a href="suppliers.html">For Suppliers</a></li>
+        <li><a href="qa.html">Quality</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== CONTACT HERO ===== -->
+  <section class="video-hero">
+    <video autoplay muted loop playsinline class="bg-video">
+      <source src="videos/contact-bg.mp4" type="video/mp4">
+    </video>
+    <div class="video-overlay"></div>
+    <div class="hero-content">
+      <h1>Contact Us</h1>
+      <p>We’re ready to assist you with buying, supplying or exporting high-quality stationery.</p>
+    </div>
+  </section>
+
+  <div class="contact-details">
+    <h2>Contact Information</h2>
+
+    <p><strong>Phone:</strong> 
+      <a href="tel:+917011432176">+91 70114 32176</a>
+    </p>
+
+    <p><strong>Email:</strong> 
+      <a href="mailto:connect@sourcenest.in">connect@sourcenest.in</a>
+    </p>
+
+    <p>
+      For business enquiries, sourcing support or partnership opportunities,
+      feel free to reach out anytime.
+    </p>
+  </div>
+
+  <!-- ===== CONTACT FORM SECTION ===== -->
+  <section class="contact-container">
+    <h2>Get in Touch</h2>
+
+    <!-- NETLIFY FORM FIXED -->
+    <form name="contact" method="POST" data-netlify="true" class="contact-form">
+      <input type="hidden" name="form-name" value="contact">
+
+      <input type="text" name="name" placeholder="Your Name" required>
+
+      <input type="email" name="email" placeholder="Email Address" required>
+
+      <!-- PHONE FIELD WITH COUNTRY CODE -->
+      <div class="phone-input-wrapper">
+        <select id="country-code" name="country_code" required>
+          <option value="+91" selected>🇮🇳 India (+91)</option>
+          <option value="+1">🇺🇸 USA (+1)</option>
+          <option value="+44">🇬🇧 UK (+44)</option>
+          <option value="+971">🇦🇪 UAE (+971)</option>
+          <option value="+61">🇦🇺 Australia (+61)</option>
+          <option value="+81">🇯🇵 Japan (+81)</option>
+          <option value="+49">🇩🇪 Germany (+49)</option>
+          <option value="+974">🇶🇦 Qatar (+974)</option>
+          <option value="+966">🇸🇦 Saudi Arabia (+966)</option>
+          <option value="+65">🇸🇬 Singapore (+65)</option>
+        </select>
+
+        <input type="number" id="phone" name="phone" placeholder="Enter phone number" required>
+      </div>
+
+      <input type="text" name="subject" placeholder="Subject" required>
+
+      <textarea name="message" placeholder="Your Message" required></textarea>
+
+      <button type="submit" class="btn-primary">Send Message</button>
+    </form>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>
+    <p>© 2025 Source Nest. All rights reserved.</p>
+  </footer>
+
+  <!-- ===== WHATSAPP BUTTON ===== -->
+  <a href="https://wa.me/917011432176?text=Hi%20Source%20Nest%2C%20I%20want%20to%20make%20an%20enquiry."
+     target="_blank"
+     class="whatsapp-btn">
+     <img src="images/whatsapp.jpeg" alt="WhatsApp">
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
